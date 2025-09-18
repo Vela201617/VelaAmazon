@@ -23,7 +23,7 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAOpn5ShOFvkAk-LPOcNuSvfBy2Ndp90xQ",
+  
   authDomain: "challenge-efeb3.firebaseapp.com",
   projectId: "challenge-efeb3",
   storageBucket: "challenge-efeb3.appspot.com", // ✅ fixed typo
